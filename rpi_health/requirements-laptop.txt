@@ -1,0 +1,8 @@
+# laptop: discover.py, train_xgb.py, check_data.py, simulate.py
+numpy
+pandas
+scikit-learn
+xgboost        # use the SAME version as on the Pi (see README, "xgboost version")
+pyyaml
+pyarrow        # optional: assignments.parquet (falls back to CSV without it)
+matplotlib     # optional: --plots

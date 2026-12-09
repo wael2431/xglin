@@ -1,0 +1,3 @@
+# Raspberry Pi Zero 2 W: collect.py (stdlib only) and infer.py
+numpy
+xgboost        # sudo apt install python3-numpy python3-xgboost   (Bookworm: xgboost 1.7.4)

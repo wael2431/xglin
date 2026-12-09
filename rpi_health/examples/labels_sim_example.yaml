@@ -1,0 +1,14 @@
+# EXAMPLE for the SYNTHETIC data only (simulate.py --sessions 12 --seed 0, then
+#   python3 discover.py --data "telemetry_sim/*.csv" --out clusters/ --weight mem_pct=2 load1=0.5 procs_running=0.5
+# ). Cluster ids change with your data: write your own labels.yaml from YOUR profiles.csv.
+# reviewed-by: example   evidence: clusters/profiles.csv (sim)
+0:  { name: STABLE,             abnormal: false }
+1:  { name: MEMORY_RAMP_UP,     abnormal: true,  notes: "dW_mem_pct +7.6 with flat cpu/temp deltas, dstd_mem_pct low (steady climb)" }
+2:  { name: THERMAL_STRESS,     abnormal: true,  notes: "dW_temp_c +1.8 at cpu 97 %, throttled_% 46 -> firmware throttling" }
+3:  { name: MEMORY_OSCILLATION, abnormal: true,  notes: "dstd_mem_pct 2.8, dW_mem_pct ~ -0.4 (alloc/free churn, no net change)" }
+4:  { name: MEMORY_RELEASE,     abnormal: false, notes: "dW_mem_pct -20.6 (memory freed)" }
+5:  { name: THERMAL_STRESS,     abnormal: true,  notes: "dW_temp_c +2.5, throttled_% 27, cpu 97 % (heating while loaded)" }
+6:  { name: MEMORY_OSCILLATION, abnormal: true,  notes: "dstd_mem_pct 2.8, dW_mem_pct +2.4 (same churn signature as 3)" }
+7:  { name: CPU_BURST,          abnormal: false, notes: "dstd_cpu_pct 28.7, dW_freq_mhz +95 (load steps)" }
+8:  { name: CPU_BURST,          abnormal: false, notes: "dstd_cpu_pct 24.2, dW_freq_mhz +303 (burst start)" }
+9:  { name: CPU_BURST,          abnormal: false, notes: "dstd_cpu_pct 26.5, dW_freq_mhz -222 (burst end)" }

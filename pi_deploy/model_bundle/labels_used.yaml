@@ -1,0 +1,6 @@
+# DRAFT for s1_run.csv / s2_run.csv (board at idle: nothing abnormal in this data). Review and edit.
+0: { name: IDLE_STEADY, abnormal: false, notes: "dW_temp_c -1.6, clock ~1.57 GHz, cpu 1.8 %" }
+1: { name: WARMING_HIGH_CLOCK, abnormal: false, notes: "dW_temp_c +2.4, clock ~2.36 GHz, cpu 9 %" }
+2: { name: IDLE_JITTER, abnormal: false, notes: "dstd_freq_mhz 407, dW_temp_c +0.5, clock ~1.6 GHz" }
+3: { name: LOAD_WARMING, abnormal: false, notes: "dW_temp_c +2.8, clock 2.4 GHz, cpu 14 %" }
+4: { name: COOLING_DOWN, abnormal: false, notes: "dW_temp_c -2.0, dW_freq_mhz -571" }
